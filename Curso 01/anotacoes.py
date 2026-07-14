@@ -1,3 +1,5 @@
+# --- List Comprehension e Lambda ---
+
 nomes = ['Dennis   ritchie', 'ALAN  Turing', 'betty Holberton']
 
 first_name = lambda x: (', ' + x[0].upper() + '.') if x else ''
